@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/dao/JobDAO.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/dao/BaseDAO.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/dao/UserDAO.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/utility/DatasetGenerator.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/web/assets/css/dashboard.css</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/web/dashboard.jsp</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/web/login.jsp</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/web/matchingReport.jsp</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/web/index.jsp</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/web/upload.jsp</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/config/DBConnection.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/controller/ApplyJobServlet.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/controller/AuthenticationServlet.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/controller/CompanyDashboardServlet.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/controller/DashboardServlet.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/controller/InterviewServlet.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/controller/JobPostServlet.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/controller/MatchingEngineServlet.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/controller/NotificationServlet.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/controller/ResumeUploadServlet.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/dao/ApplicationDAO.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/dao/InterviewQuestionDAO.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/dao/InterviewScheduleDAO.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/dao/NotificationDAO.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/dao/ResumeDAO.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/dao/SavedJobDAO.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/model/Application.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/model/CandidateMatch.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/model/Experience.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/model/InterviewSchedule.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/model/JobDescription.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/model/Notification.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/model/Resume.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/model/SavedJob.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/model/Skill.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/model/User.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/utility/AIEngine.java</file>
+            <file>file:/C:/Program%20Files/Apache%20Software%20Foundation/Tomcat%209.0/SmartResumeMatcher/src/java/utility/EmailService.java</file>
+        </group>
+    </open-files>
+</project-private>

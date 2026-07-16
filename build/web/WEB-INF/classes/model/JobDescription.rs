@@ -1,0 +1,1 @@
+com.smartresume.model.JobDescription
