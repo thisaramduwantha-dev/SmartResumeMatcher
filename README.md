@@ -1,4 +1,6 @@
- 🚀 SmartResume.AI — Premium AI-Powered Recruitment & ATS Matching Platform
+NAME :- H.M.T.M.CHANDARSEKARA
+INDEX :-BAD-IT-2324-F-020
+🚀 SmartResume.AI — Premium AI-Powered Recruitment & ATS Matching Platform
 
 [![Java Version](https://img.shields.io/badge/Java-17%2B-orange.svg?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/)
 [![Server](https://img.shields.io/badge/Tomcat-9.0-blue.svg?style=for-the-badge&logo=apache-tomcat&logoColor=white)](https://tomcat.apache.org/)
