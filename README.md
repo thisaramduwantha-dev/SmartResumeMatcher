@@ -1,4 +1,4 @@
-# # 🚀 SmartResume.AI — Premium AI-Powered Recruitment & ATS Matching Platform
+ 🚀 SmartResume.AI — Premium AI-Powered Recruitment & ATS Matching Platform
 
 [![Java Version](https://img.shields.io/badge/Java-17%2B-orange.svg?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/)
 [![Server](https://img.shields.io/badge/Tomcat-9.0-blue.svg?style=for-the-badge&logo=apache-tomcat&logoColor=white)](https://tomcat.apache.org/)
@@ -10,26 +10,26 @@ SmartResume.AI is a modern, enterprise-grade Java web application designed to br
 
 ---
 
-## 🌟 Key Features
+🌟 Key Features
 
-### 🏢 Recruiter & HR Dashboard
-- **Job Creation & Posting**: Publish detailed job roles specifying minimum experience, target degree, and required skill sets.
-- **Ranked Applicant Pipeline**: Automatically lists candidates sorted by their calculated ATS compatibility scores.
-- **Interactive Interview Scheduler**: Set up interviews, record grades, and leave detailed technical/behavioral feedback.
+🏢 Recruiter & HR Dashboard
+- Job Creation & Posting**: Publish detailed job roles specifying minimum experience, target degree, and required skill sets.
+- Ranked Applicant Pipeline**: Automatically lists candidates sorted by their calculated ATS compatibility scores.
+- Interactive Interview Scheduler**: Set up interviews, record grades, and leave detailed technical/behavioral feedback.
 
-### 🎓 Candidate Dashboard
-- **Dynamic Resume Upload & Parsing**: Submit resumes in raw text format for instant parsing and keyword tokenization.
-- **Multi-Algorithm ATS Scoring**: Get a detailed breakdown of your compatibility with job openings using Jaccard Similarity, Levenshtein Distance, and Cosine Similarity (TF-IDF Vector Space Model).
-- **Interactive Practice Interviews**: Complete self-assessment mock interviews evaluated in real-time against ideal technical responses.
-- **Customized Learning Roadmaps**: Receive personalized course suggestions (e.g., Udemy, Coursera) and target projects based on missing skills.
+ 🎓 Candidate Dashboard
+- Dynamic Resume Upload & Parsing**: Submit resumes in raw text format for instant parsing and keyword tokenization.
+- Multi-Algorithm ATS Scoring**: Get a detailed breakdown of your compatibility with job openings using Jaccard Similarity, Levenshtein Distance, and Cosine Similarity (TF-IDF Vector Space Model).
+- Interactive Practice Interviews**: Complete self-assessment mock interviews evaluated in real-time against ideal technical responses.
+- Customized Learning Roadmaps**: Receive personalized course suggestions (e.g., Udemy, Coursera) and target projects based on missing skills.
 
----
 
-## 🏗️ System Architecture
+
+🏗️ System Architecture
 
 The project follows a decoupled **MVC (Model-View-Controller)** pattern built on standard Java Servlets, JSP, JDBC, and a MySQL relational backend.
 
-```mermaid
+mermaid
 graph TD
     %% Client Tier
     subgraph Client Tier [Front-End Interface]
